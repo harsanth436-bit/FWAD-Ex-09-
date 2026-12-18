@@ -120,29 +120,14 @@ event.html
 </body>
 </html>
 
-contact.html
-
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Zazzle '24 - Contact Page</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
-    <div class="container">
-        <h1>THANK YOU!</h1>
-        <p>Ignite your passion for dance at this electrifying celebration!</p>
-        <h2>Contact Us</h2>
-        <p>Email: saveethaengineeringcollege@gmail.com</p>
-        <p>Phone: +91 95674 36568 <br> +044 56789057</p>
-    </div>
-</body>
-</html>
-
 ```
 OUTPUT:
+
+<img width="425" height="742" alt="Screenshot 2026-12-18 124435" src="https://github.com/user-attachments/assets/7707721b-3195-42f4-84fc-5054fb161749" />
+
+<img width="410" height="762" alt="Screenshot 2026-12-18 124448" src="https://github.com/user-attachments/assets/4369b44a-b77b-49d9-b5a0-6da3b39c4f23" />
+
+<img width="390" height="753" alt="Screenshot 2026-12-18 124500" src="https://github.com/user-attachments/assets/921da7cb-6ba8-41b3-8a38-e833fcafd038" />
 
 RESULT:
 
